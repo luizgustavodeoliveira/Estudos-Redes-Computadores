@@ -7,7 +7,10 @@ Seja bem vindo ao meu repositório de estudos de Redes de Computadores. Aqui col
 ## Índice dos projetos
 
 **Projeto 01**\
-Rede de computadores interligadas por um roteador. IPs configurados manualmente.
+Redes de computadores interligadas por um roteador. IPs configurados manualmente.
 
 **Projeto 02**\
-Rede de computadores interligadas por um roteador. IPs distribuídos dinamicamente via DHCP.
+Redes de computadores interligadas por um roteador. IPs distribuídos dinamicamente via DHCP.
+
+**Projeto 03**\
+Rede de computadores interligadas por 2 roteadores. IPs configurados manualmente.
